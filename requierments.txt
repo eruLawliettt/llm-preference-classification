@@ -25,6 +25,7 @@ sentence-transformers
 accelerate
 peft
 sentencepiece
+langdetect
 
 # Utilities
 tqdm
