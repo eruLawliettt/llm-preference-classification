@@ -1,0 +1,33 @@
+# PyTorch with CUDA 13.2
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.16.0+cu132
+
+# Data processing
+numpy
+pandas
+scipy
+pyarrow
+
+# Visualization
+matplotlib
+seaborn
+
+# Classical ML
+scikit-learn
+catboost
+lightgbm
+
+# NLP & Transformers
+transformers
+datasets
+tokenizers
+sentence-transformers
+accelerate
+peft
+sentencepiece
+
+# Utilities
+tqdm
+ipykernel
+jupyter
+kaggle

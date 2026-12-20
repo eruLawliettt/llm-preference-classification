@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/
+*.csv
+*.parquet
+*.feather
+
+# Model weights and checkpoints
+checkpoints/
+models/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+*.joblib
+*.pkl
+
+# Experiment tracking
+wandb/
+mlruns/
+runs/
+logs/
+*.log
+
+# Predictions
+submissions/
+outputs/
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# Credentials
+.env
+kaggle.json
+
+# OS
+.DS_Store
+Thumbs.db
